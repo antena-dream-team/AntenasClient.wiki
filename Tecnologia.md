@@ -22,7 +22,7 @@ Nós utilizamos a base que o Vue CLI nos oferece, mas com algumas melhorias que 
   | - views
 ```
 
-- **.circleci**: Esta pasta é responsável pelo CI do projeto, que será melhor explicado na parte de [DevOps](https://github.com/antena-dream-team/AntenasClient/wiki/DevOps#circleci).
+- **.circleci**: Esta pasta é responsável pelo CI do projeto, que será melhor explicado na parte de [DevOps](https://github.com/antena-dream-team/AntenasClient/wiki/DevOps).
 
 - **public**: É onde fica a base do projeto, o *index.html*, porém, não é nesta pasta onde fica o conteúdo do site em si, neste diretório é apenas onde fica a base para o Vue CLI, na hora de buildar o projeto, pegue e junte ao conteúdo.
 
