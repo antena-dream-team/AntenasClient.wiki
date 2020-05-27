@@ -25,9 +25,9 @@ Para conferir a API que alimenta o Antenas Client, visite o repositório [Antena
 
     2.7. [Scripts](https://github.com/antena-dream-team/AntenasClient/wiki/Tecnologia#scripts)
 
-3. [DevOps]()
+3. [DevOps](https://github.com/antena-dream-team/AntenasClient/wiki/DevOps#circleci)
 
-    3.1. [.circleci]()
+    3.1. [.circleci](https://github.com/antena-dream-team/AntenasClient/wiki/DevOps#circleci-1)
 
 ---
 
